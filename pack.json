@@ -1,0 +1,13 @@
+{
+  "v": 1,
+  "checked": "November 30, 2026",
+  "note": "Menu THC per batch (THC + THCA as listed) from Pennsylvania dispensary menus. Read by the Strain Lab app once a day.",
+  "sources": ["https://vytaloptions.com/shop/flower"],
+  "seen": {
+    "Animal Face": [34.30, 37.12],
+    "Cherry Maui Wowie": [34.42, 36.20],
+    "Gogurtz": [37.46, 34.00],
+    "Brownie Scout": [36.47, 32.44, 39.35],
+    "Graham Cracker": [41.61, 41.45]
+  }
+}
