@@ -1,0 +1,44 @@
+# Strain names the app knows (Pennsylvania). pack.json keys must match one exactly.
+Animal Face
+Animal Scout
+Apple Blossom
+Banana Boo Boo
+Banana CP
+Bio Jesus
+Black Domina
+Blue Beach Haze
+Brownie Scout
+Chaos Kush
+Cherry AK
+Cherry Maui Wowie
+Cherry Punch
+Chimera Junky
+Crown
+Crypto
+Dark Rainbow
+Delphi Diesel
+Disco Diesel
+Durban
+Foreign Kush Mints
+Gas Guzzler
+Gelato Glove
+Giggin Grapes
+Giggle Gas
+Gogurtz
+Gold Rush
+Graham Cracker
+Grape Skunk
+Guwop Green
+Guzzlerz
+Hall Pass
+Mango Mintality
+Novarine
+Purple Submarine
+Shadowberry
+Stardawg
+Stink Bomb
+The Bling
+UV Bon Bon
+WC Watermelon Z
+Zealousy
+Zoza
