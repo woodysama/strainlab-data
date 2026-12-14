@@ -9,7 +9,23 @@
     "https://www.jointcommerce.com/dispensaries/zen-leaf-york/menu?category=Flower",
     "https://vytaloptions.com/locations/harrisburg/menu/",
     "https://vytaloptions.com/locations/state-college/menu/menu/",
-    "https://www.jointcommerce.com/strains/the-bling"
+    "https://www.jointcommerce.com/strains/the-bling",
+    "https://weedmaps.com/dispensaries/trulieve-philadelphia/flower",
+    "https://weedmaps.com/dispensaries/trulieve-york/flower/smalls",
+    "https://weedmaps.com/dispensaries/trulieve-york/flower/ground",
+    "https://weedmaps.com/dispensaries/trulieve-lancaster/flower",
+    "https://weedmaps.com/dispensaries/trulieve-lancaster/flower/smalls",
+    "https://weedmaps.com/dispensaries/trulieve-lancaster/flower/ground",
+    "https://www.jointcommerce.com/strains/sapphire-scout",
+    "https://www.jointcommerce.com/strains/stay-puft?stores=more",
+    "https://www.jointcommerce.com/strains/4-kings",
+    "https://www.jointcommerce.com/strains/purple-submarine",
+    "https://www.jointcommerce.com/strains/giggle-gas",
+    "https://www.jointcommerce.com/strains/chaos-kush",
+    "https://www.jointcommerce.com/strains/guwop-green",
+    "https://www.jointcommerce.com/strains/cherry-maui-wowie",
+    "https://www.jointcommerce.com/strains/guzzlerz",
+    "https://www.jointcommerce.com/strains/afgooey/pennsylvania/york"
   ],
   "seen": {
     "Animal Face": [
@@ -20,7 +36,8 @@
     ],
     "Cherry Maui Wowie": [
       34.42,
-      36.2
+      36.2,
+      32
     ],
     "Gogurtz": [
       37.46,
@@ -33,36 +50,53 @@
     ],
     "Graham Cracker": [
       41.61,
-      41.45
+      41.45,
+      36.54
     ],
     "Dark Rainbow": [
       27.41,
-      30
+      30,
+      26.84,
+      21.85,
+      24.36
     ],
     "Blue Beach Haze": [
       26.47,
-      31
+      31,
+      27.03,
+      23.34
     ],
     "Bio Jesus": [
-      24
+      24,
+      20.95
     ],
     "Cherry AK": [
       27,
-      25
+      25,
+      24.38
     ],
     "Chimera Junky": [
-      26
+      26,
+      23.61
     ],
     "Guwop Green": [
-      31
+      31,
+      24,
+      25
     ],
     "Purple Submarine": [
       27,
-      24
+      24,
+      22,
+      23,
+      25,
+      20
     ],
     "Shadowberry": [
       33,
-      28
+      28,
+      23.93,
+      22.74
     ],
     "Stardawg": [
       27,
@@ -73,7 +107,8 @@
       23,
       30,
       31,
-      27
+      27,
+      22
     ],
     "WC Watermelon Z": [
       30,
@@ -81,25 +116,108 @@
     ],
     "Sour Gremlin": [
       34.33,
-      34.66
+      34.66,
+      24.23
     ],
     "Singapore Sling #9": [
-      33.94
+      33.94,
+      22.1
     ],
     "Sour Diesel": [
-      39.93
+      39.93,
+      16.55
     ],
     "Mint Condition": [
       29.3
     ],
     "Pineapple Upside Down Cake": [
-      28.85
+      28.85,
+      28.42
     ],
     "Firecracker": [
-      32.06
+      32.06,
+      30.1,
+      25.24
     ],
     "Crown": [
       27.5
+    ],
+    "Stay Puft": [
+      34.84,
+      27.53,
+      30.04,
+      31
+    ],
+    "Billy Ocean": [
+      29.47,
+      35.06
+    ],
+    "Disco Diesel": [
+      28.43,
+      25.45
+    ],
+    "Admiral Apple": [
+      29.74,
+      24.69,
+      22.36,
+      32.17,
+      21.88
+    ],
+    "Sour OG Chem": [
+      22.04,
+      22.41
+    ],
+    "Fruit Gushers": [
+      18.89
+    ],
+    "Melonade": [
+      21.43
+    ],
+    "Apples & Bananas": [
+      17.37
+    ],
+    "Dream N' Sour": [
+      25.29
+    ],
+    "Chaos Kush": [
+      25.84,
+      27,
+      24,
+      29
+    ],
+    "Jet Fuel": [
+      25.61
+    ],
+    "Pink Certz": [
+      28.13
+    ],
+    "Sapphire Scout": [
+      31,
+      28,
+      32,
+      30,
+      26
+    ],
+    "4 Kings OG": [
+      27,
+      28,
+      25
+    ],
+    "Giggle Gas": [
+      31,
+      27
+    ],
+    "Guzzlerz": [
+      23,
+      24,
+      27,
+      21,
+      26
+    ],
+    "Afgooey": [
+      25.19,
+      28,
+      26
     ]
   }
 }

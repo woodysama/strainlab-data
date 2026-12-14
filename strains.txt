@@ -1,4 +1,7 @@
 # Strain names the app knows (Pennsylvania). pack.json keys must match one exactly.
+4 Kings OG
+Admiral Apple
+Afgooey
 Animal Face
 Animal Scout
 Apple Blossom
@@ -7,6 +10,7 @@ Banana Boo Boo
 Banana CP
 Banana Punch
 Ben Danklin
+Billy Ocean
 Bio Jesus
 Black Domina
 Blue Beach Haze
@@ -54,6 +58,7 @@ Pink Certz
 Purple Submarine
 Quantum Kush
 Rebel Sour 2.0
+Sapphire Scout
 Shadowberry
 Siberian Peach Cake
 Singapore Sling #9
@@ -64,6 +69,7 @@ Sour OG Chem
 Space Age Cake
 Space Age K
 Stardawg
+Stay Puft
 Stink Bomb
 Suit N' Tie
 The Bling
